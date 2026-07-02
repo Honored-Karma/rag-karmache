@@ -1,4 +1,4 @@
-# Rag-karmache!
+# Rag-karmache
 
 **Локальный RAG-чат по PDF — без облака, на трёх языках.**
 
